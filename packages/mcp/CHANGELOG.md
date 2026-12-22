@@ -1,5 +1,14 @@
 # @heyclaude/mcp Changelog
 
+## [1.2.0](https://github.com/JSONbored/awesome-claude/compare/mcp-v1.1.0...mcp-v1.2.0) (2026-12-22)
+
+
+### Features
+
+* **mcp:** hand out the command that installs a skill ([#6414](https://github.com/JSONbored/awesome-claude/issues/6414)) ([dfeb789](https://github.com/JSONbored/awesome-claude/commit/dfeb789262c96e85ba14dd970382b86eef717c5c))
+* **skills:** make the install command install the skill ([#6405](https://github.com/JSONbored/awesome-claude/issues/6405)) ([bb0c4d3](https://github.com/JSONbored/awesome-claude/commit/bb0c4d382e0d9b1e7d63df1a143dd193e446a5e1))
+* **submissions:** ask for the command that installs a skill ([#6415](https://github.com/JSONbored/awesome-claude/issues/6415)) ([5c8307e](https://github.com/JSONbored/awesome-claude/commit/5c8307e60048d4aa51ba8e08f0d24ceca7541d2f))
+
 ## [1.1.0](https://github.com/JSONbored/awesome-claude/compare/mcp-v1.0.0...mcp-v1.1.0) (2026-12-21)
 
 
